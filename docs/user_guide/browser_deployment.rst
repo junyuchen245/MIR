@@ -3,10 +3,10 @@ Registration in the browser
 
 .. raw:: html
 
-   <p><a class="mir-btn mir-btn-primary" href="https://junyuchen.me/playground/">Open the live playground</a></p>
+   <p><a class="mir-btn mir-btn-primary" href="https://junyuchen.me/demos/registration/">Open the live playground</a></p>
 
 MIR models are plain PyTorch modules, so they export to ONNX and run anywhere ONNX Runtime does, including a
-web page. The `registration playground <https://junyuchen.me/playground/>`__ on Junyu Chen's site does exactly
+web page. The `registration playground <https://junyuchen.me/demos/registration/>`__ on Junyu Chen's site does exactly
 that: a hypernetwork-conditioned VFA model with **spatially varying regularization** (SPR), the method
 introduced in `Chen et al., Medical Image Analysis 2025 <https://www.sciencedirect.com/science/article/pii/S1361841525004335>`__
 and implemented in MIR, registers brain MRI slices in the visitor's browser. Two sliders re-condition the

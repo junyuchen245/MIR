@@ -1,6 +1,6 @@
 # Registration in the browser: HyperVFA-SPR in 2D with ONNX Runtime Web
 
-Live demo: **https://junyuchen.me/playground/**
+Live demo: **https://junyuchen.me/demos/registration/**
 
 This tutorial trains two small 2D registration networks with MIR and runs them *in the browser*:
 
@@ -89,7 +89,7 @@ cd web && python3 -m http.server 8000      # then open http://localhost:8000/
 ```
 
 `web/index.html` + `web/playground.js` + `web/playground.css` are a standalone copy of the live page. By default
-`index.html` points `data-assets` at `https://junyuchen.me/assets/playground` so it works without training
+`index.html` points `data-assets` at `https://junyuchen.me/assets/demos/registration` so it works without training
 anything; change it to `.` to use your own `web/samples` and `web/models`. The JavaScript does the warping
 (bilinear), label warping (nearest), Dice, Jacobian determinants and the deformed-grid overlay itself; the
 network is run with [ONNX Runtime Web](https://onnxruntime.ai/docs/tutorials/web/) (WebAssembly, loaded from

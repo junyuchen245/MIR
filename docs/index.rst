@@ -63,7 +63,7 @@ Why MIR
 
       Learn where the deformation should be smooth and where it may be sharp, with Beta priors,
       hypernetwork-conditioned strength, or weighted metrics. Try it live in the
-      `browser playground <https://junyuchen.me/playground/>`__.
+      `browser playground <https://junyuchen.me/demos/registration/>`__.
 
    .. grid-item-card:: :octicon:`tools;1.2em` Training toolbox
       :link: user_guide/losses_metrics

@@ -129,7 +129,7 @@ Deployment
      - Contents
    * - ``web_playground_HyperVFASPR_2D``
      - Train 2D HyperVFA-SPR / HyperVFA on IXI slices, export to ONNX and run them in a web page with ONNX
-       Runtime Web: the `live playground <https://junyuchen.me/playground/>`__
+       Runtime Web: the `live playground <https://junyuchen.me/demos/registration/>`__
        (:doc:`user_guide/browser_deployment`).
 
 Pretrained weights and dataset files used by the tutorials are listed in

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3.8
-"""Train the small 2D hypernetwork VFA models behind the browser registration playground (https://junyuchen.me/playground/).
+"""Train the small 2D hypernetwork VFA models behind the browser registration playground (https://junyuchen.me/demos/registration/).
 
   --model spr    HyperVFASPR: spatially varying regularization, 2 hyperparameters in [0,1]
                  (h0 -> Beta-prior strength alpha, h1 -> gradient-regularizer weight)
