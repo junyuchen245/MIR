@@ -6,6 +6,12 @@ a deformation, and with it whether the deformation is guaranteed to be smooth an
 (diffeomorphic), whether its inverse is available, and how it should be regularized. In MIR the
 transformation model is a constructor argument or a wrapper, independent of the architecture.
 
+.. tip::
+
+   **Try it interactively.** In the `transformation explorer <https://junyuchen.me/demos/transformations/>`__ you
+   draw a deformation on a brain slice and see it applied as a displacement and as an SVF side by side, with live
+   folding, digital-diffeomorphism and inverse-consistency checks.
+
 At a glance
 -----------
 

@@ -116,6 +116,14 @@ Running it in JavaScript
 Warping, label warping, Dice, the Jacobian determinant and the deformed-grid overlay are a few dozen lines of
 JavaScript (``web/playground.js`` in the tutorial). Nothing leaves the visitor's device.
 
+More demos built on MIR
+-----------------------
+
+- `Model arena <https://junyuchen.me/demos/mir-arena/>`__: six 2D MIR models (VFA, TransMorph, VoxelMorph, each with
+  displacement or SVF output) trained with one recipe and compared side by side.
+- `Transformation explorer <https://junyuchen.me/demos/transformations/>`__: a JavaScript port of ``VecInt`` and
+  ``SpatialTransformer`` with the 2D digital-diffeomorphism check; no network involved.
+
 Reference
 ---------
 

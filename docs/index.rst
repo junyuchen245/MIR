@@ -142,6 +142,27 @@ A first look
          jac = calc_jac_dets(disp + get_identity_grid(disp))
          n_folded, _, folded_volume, _ = calc_measurements(jac, mask)
 
+Try MIR in your browser
+-----------------------
+
+.. grid:: 1 2 3 3
+   :gutter: 3
+
+   .. grid-item-card:: :octicon:`versions;1.2em` Model arena
+      :link: https://junyuchen.me/demos/mir-arena/
+
+      VFA, TransMorph and VoxelMorph with displacement or SVF outputs, side by side on the same brain MRI pair.
+
+   .. grid-item-card:: :octicon:`git-merge;1.2em` Transformation explorer
+      :link: https://junyuchen.me/demos/transformations/
+
+      Draw a deformation and compare a displacement with a diffeomorphic SVF: folding, Jacobians, inverses.
+
+   .. grid-item-card:: :octicon:`meter;1.2em` Spatially varying regularization
+      :link: https://junyuchen.me/demos/registration/
+
+      A 2D HyperVFA-SPR: drag the prior and regularization sliders and watch the learned map respond.
+
 Explore the documentation
 -------------------------
 
